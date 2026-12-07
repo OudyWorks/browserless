@@ -27,7 +27,7 @@
     "@types/node": "^26.6.11",
     "marked": "^18.4.0",
     "playwright-core": "^1.65.1",
-    "puppeteer-core": "^25.19.0",
+    "puppeteer-core": "^26.0.0",
     "typescript": "^6.0.3",
     "typescript-json-schema": "^0.68.0"
   }
