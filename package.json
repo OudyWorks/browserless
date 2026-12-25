@@ -17,7 +17,7 @@
   "author": "",
   "license": "",
   "dependencies": {
-    "@browserless.io/browserless": "^2.66.1"
+    "@browserless.io/browserless": "^2.67.0"
   },
   "playwrightVersions": {
     "default": "playwright-core"
